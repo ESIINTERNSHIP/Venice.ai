@@ -1,0 +1,11 @@
+FAQ
+===
+
+Frequently asked questions for Venice AI.
+
+Leading models for text, images, video, audio, and code live in one privacy-focused platform.
+
+- Iterate in small steps and keep the best version.
+- Use structured headings for long-form content.
+- Compare two models when quality really matters.
+- Start with a clear goal and a specific audience.

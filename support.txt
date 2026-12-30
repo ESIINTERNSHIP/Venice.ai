@@ -1,0 +1,11 @@
+Support
+=======
+
+Help and troubleshooting for Venice AI.
+
+Private by design, Venice AI is built for creators who value freedom.
+
+- Save reusable prompts in your personal library.
+- Use structured headings for long-form content.
+- Keep private material inside private workflows.
+- Describe tone, format, and length before generating.

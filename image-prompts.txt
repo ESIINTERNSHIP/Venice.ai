@@ -1,0 +1,11 @@
+Image Prompts
+=============
+
+Visual generation prompts for Venice AI.
+
+Generate, refine, and publish without giving up control of your ideas.
+
+- Describe tone, format, and length before generating.
+- Review every output before publishing it anywhere.
+- Save reusable prompts in your personal library.
+- Iterate in small steps and keep the best version.

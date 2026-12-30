@@ -1,0 +1,13 @@
+{
+  "name": "Models",
+  "description": "available model categories",
+  "platform": "Venice AI",
+  "privacy": "zero data retention",
+  "encryption": "end-to-end",
+  "features": [
+    "Keep private material inside private workflows.",
+    "Save reusable prompts in your personal library.",
+    "Use structured headings for long-form content.",
+    "Compare two models when quality really matters."
+  ]
+}

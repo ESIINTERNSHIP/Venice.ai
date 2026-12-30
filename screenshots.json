@@ -1,0 +1,13 @@
+{
+  "name": "Screenshots",
+  "description": "interface capture list",
+  "platform": "Venice AI",
+  "privacy": "zero data retention",
+  "encryption": "end-to-end",
+  "features": [
+    "Review every output before publishing it anywhere.",
+    "Save reusable prompts in your personal library.",
+    "Use structured headings for long-form content.",
+    "Start with a clear goal and a specific audience."
+  ]
+}

@@ -1,0 +1,11 @@
+History
+=======
+
+Platform evolution notes for Venice AI.
+
+Generate, refine, and publish without giving up control of your ideas.
+
+- Use structured headings for long-form content.
+- Compare two models when quality really matters.
+- Describe tone, format, and length before generating.
+- Save reusable prompts in your personal library.

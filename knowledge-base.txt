@@ -1,0 +1,11 @@
+Knowledge Base
+==============
+
+Reference articles for Venice AI.
+
+Private by design, Venice AI is built for creators who value freedom.
+
+- Iterate in small steps and keep the best version.
+- Save reusable prompts in your personal library.
+- Compare two models when quality really matters.
+- Use structured headings for long-form content.

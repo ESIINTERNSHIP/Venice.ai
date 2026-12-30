@@ -1,0 +1,15 @@
+/* Design System — Venice AI */
+:root {
+  --venice-bg: #020617;
+  --venice-surface: #0f172a;
+  --venice-accent: #14b8a6;
+  --venice-text: #f8fafc;
+}
+
+.design-system {
+  background: var(--venice-bg);
+  color: var(--venice-text);
+  border: 1px solid rgba(20, 184, 166, 0.35);
+  border-radius: 16px;
+  padding: 24px;
+}

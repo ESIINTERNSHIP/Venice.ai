@@ -1,0 +1,11 @@
+Gallery
+=======
+
+Visual inspiration collection for Venice AI.
+
+Private by design, Venice AI is built for creators who value freedom.
+
+- Keep private material inside private workflows.
+- Compare two models when quality really matters.
+- Save reusable prompts in your personal library.
+- Review every output before publishing it anywhere.

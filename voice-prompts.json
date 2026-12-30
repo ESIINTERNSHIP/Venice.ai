@@ -1,0 +1,13 @@
+{
+  "name": "Voice Prompts",
+  "description": "narration prompt examples",
+  "platform": "Venice AI",
+  "privacy": "zero data retention",
+  "encryption": "end-to-end",
+  "features": [
+    "Iterate in small steps and keep the best version.",
+    "Review every output before publishing it anywhere.",
+    "Use structured headings for long-form content.",
+    "Save reusable prompts in your personal library."
+  ]
+}

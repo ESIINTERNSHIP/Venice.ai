@@ -1,0 +1,11 @@
+Library
+=======
+
+Saved creations organization for Venice AI.
+
+Leading models for text, images, video, audio, and code live in one privacy-focused platform.
+
+- Start with a clear goal and a specific audience.
+- Use structured headings for long-form content.
+- Review every output before publishing it anywhere.
+- Describe tone, format, and length before generating.

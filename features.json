@@ -1,0 +1,13 @@
+{
+  "name": "Features",
+  "description": "platform capability list",
+  "platform": "Venice AI",
+  "privacy": "zero data retention",
+  "encryption": "end-to-end",
+  "features": [
+    "Compare two models when quality really matters.",
+    "Describe tone, format, and length before generating.",
+    "Start with a clear goal and a specific audience.",
+    "Use structured headings for long-form content."
+  ]
+}

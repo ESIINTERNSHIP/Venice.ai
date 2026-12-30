@@ -1,0 +1,13 @@
+{
+  "name": "Studio",
+  "description": "creative studio overview",
+  "platform": "Venice AI",
+  "privacy": "zero data retention",
+  "encryption": "end-to-end",
+  "features": [
+    "Use structured headings for long-form content.",
+    "Review every output before publishing it anywhere.",
+    "Save reusable prompts in your personal library.",
+    "Compare two models when quality really matters."
+  ]
+}
